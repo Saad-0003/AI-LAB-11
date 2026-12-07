@@ -24,5 +24,12 @@ model3 = KNeighborsClassifier(n_neighbors=3)
 model3.fit(X, y)
 prediction3 = model3.predict(new_player)
 
+model5 = KNeighborsClassifier(n_neighbors=5)
+model5.fit(X, y)
+prediction5 = model5.predict(new_player)
+
 print("K = 1:", prediction1[0])
 print("K = 3:", prediction3[0])
+print("K = 5:", prediction5[0])
+
+
